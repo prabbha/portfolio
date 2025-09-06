@@ -1,0 +1,82 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S. Venkadaprabha | Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f6f7; }
+    header { background: #2E4053; color: white; padding: 20px; text-align: center; }
+    section { padding: 20px; max-width: 800px; margin: auto; }
+    h2 { color: #1F618D; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
+    ul { line-height: 1.8; }
+    footer { background: #2E4053; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>S. Venkadaprabha</h1>
+  <p>Final-year Biomedical Engineering Student | Aspiring Biomedical Engineer</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>Passionate about applying engineering principles to solve real-world healthcare challenges and improve patient outcomes.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li>Technical: C, C++, Data Structures, Medical Equipment Handling</li>
+    <li>Soft Skills: Problem Solving, Teamwork, Time Management</li>
+    <li>Tools: Multimeter, Electrode & Sensor</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li><b>B.E. Biomedical Engineering</b>, PSR Engineering College, Sivakasi (2022–2026) – GPA: 8.4</li>
+    <li><b>HSC</b>, Govt. Hr. Sec. School, Pilaiyarnatham (2021–2022) – 86.17%</li>
+    <li><b>SSLC</b>, Govt. Hr. Sec. School, Pilaiyarnatham (2019–2020) – 88.4%</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <p><b>AI-assisted Solution for Empowering Mobility of Visually Impaired People</b><br>
+  Developed a wearable device using Raspberry Pi, Pi Camera, OpenCV, and Tesseract OCR. Converts bus name boards into real-time speech output.</p>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <ul>
+    <li>Rudiments on Medical Equipment – ISTE</li>
+    <li>Application for Ultrasound Machine – Cyrix Health Care Pvt. Ltd.</li>
+    <li>Critical Care Equipment Training – KAV Biomedical</li>
+    <li>Deep Analysis of Medical Equipment – Atheenapandian Pvt. Ltd.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Internship Experience</h2>
+  <ul>
+    <li>Sruthi Hospital, Sivakasi – Medical Equipment Handling (8 days)</li>
+    <li>RS Ortho Hospital, Rajapalayam – Equipment Training (10 days)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>📞 8056450729 | ✉️ prabhasripathi19@gmail.com | 📍 Kovilpatti, Tamil Nadu</p>
+</section>
+
+<footer>
+  <p>© 2025 S. Venkadaprabha | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
